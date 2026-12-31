@@ -18,6 +18,23 @@
       "katex": true
     },
     {
+      "title": "Delegated Authority Evaluations v1.0",
+      "spec_directory": "./single-file-spec/v1.0/",
+      "output_path": "./site/v1.0/",
+      "logo": "../logo.svg",
+      "logo_link": "https://github.com/decentralized-identity/delegated-authority-evaluations",
+      "source": {
+        "host": "github",
+        "account": "decentralized-identity",
+        "repo": "delegated-authority-evaluations"
+      },
+      "external_specs": [
+        {
+         }
+      ],
+      "katex": true
+    },
+    {
       "title": "Delegated Authority Evaluations v1.0-rc1",
       "spec_directory": "./single-file-spec/v1.0-rc1/",
       "output_path": "./site/v1.0-rc1/",

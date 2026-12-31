@@ -1,13 +1,14 @@
-Delegated Authority Evaluations v1.0 Preview
+Delegated Authority Evaluations v1.0.X Editor's Draft
 ==================
 
-**Specification Status:** Working Group Consensus Draft (Pending DIF Steering Committee Approval)
+**Specification Status:** Editor's Draft
 
 **Latest Draft:**
   [https://identity.foundation/delegated-authority-evaluations](https://identity.foundation/delegated-authority-evaluations)
 
 **Ratified Versions:**
 
+* [v1.0](./v1.0/): DIF Steering Committee Approval, 9 December 2026
 * [v1.0-rc1](./v1.0-rc1/): Working Group consensus, 17 November 2026
 
 Editors:
