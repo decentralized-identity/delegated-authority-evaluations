@@ -9,7 +9,7 @@ Delegated Authority Evaluations v1.0
 **Ratified Versions:**
 
 * v1.0: DIF Steering Committee Approval, 9 December 2026
-* [v1.0-rc1](./v1.0-rc1/): Working Group consensus, 17 November 2026
+* [v1.0-rc1](../v1.0-rc1/): Working Group consensus, 17 November 2026
   
 Editors:
 
@@ -34,10 +34,10 @@ Participate:
 
 ## Related Specifications
 
-- [Problem Space Report](https://identity.foundation/delegated-authority-report/)
+- [Problem Space Report](https://identity.foundation/delegated-authority-report/v1.0/)
 - Specification Evaluations (You are here)
-- [Threat Model](https://identity.foundation/delegated-authority-threat-model/)
-- [Governance Considerations](https://identity.foundation/governance-of-delegated-authority-report/)
+- [Threat Model](https://identity.foundation/delegated-authority-threat-model/v1.0/)
+- [Governance Considerations](https://identity.foundation/governance-of-delegated-authority-report/v1.0/)
 - [Agentic-Delegation User-Story Walk-through](https://www.youtube.com/watch?v=u-uWl_s0PPM)
 
 ## Introduction
